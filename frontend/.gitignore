@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+.DS_Store
+npm-debug.log
+yarn-error.log
+coverage/
+.vite/
+.idea/
+.vscode/
+*.local
+*.log
+*.sublime-workspace
+*.sublime-project
+# MacOS
+*.DS_Store
+# VSCode
+.vscode/
+# Production
+build/
