@@ -1,8 +1,6 @@
 <template>
   <div class="daily-check">
-    <div 
-      v-for="(day, index) in days" 
-      :key="index" 
+    <div
       class="day-item"
     >
       <input 

@@ -1,7 +1,7 @@
 <template>
   <div id="app">
     <header class="app-header">
-      <h1>Vue.js Demo Application</h1>
+      <h1>Vue.js Demo Productivity App</h1>
     </header>
     
     <main class="main-content">
@@ -9,7 +9,7 @@
     </main>
     
     <footer class="app-footer">
-      <p>&copy; 2024 Vue.js Demo App</p>
+      <p>&copy; 2025 Vue.js Demo Productivity App</p>
     </footer>
   </div>
 </template>
